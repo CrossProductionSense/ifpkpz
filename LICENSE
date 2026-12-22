@@ -1,0 +1,45 @@
+Multi-license repository notice
+
+This repository contains separately attributed indicator collections.
+
+1. Smart Money Concepts collection
+
+Files under indicators/smc/ adapt Smart Money Concepts (SMC) [LuxAlgo],
+© LuxAlgo, and are distributed under Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+
+License deed:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Legal code:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
+
+2. Optimal Trade Entry collection
+
+indicators/ote/OTE_CP.py preserves the source header's Mozilla Public License
+2.0 (MPL-2.0) attribution for Smart Money Fibonacci OTE Engine [ChartPrime].
+
+License text:
+https://www.mozilla.org/MPL/2.0/
+
+See indicators/ote/LICENSE.md for the scoped notice.
+
+3. Historical Similarity collection
+
+Files under indicators/historical-similarity/ are original repository
+contributions distributed under CC BY-NC-SA 4.0.
+
+4. Support Resistance Channels
+
+indicators/support-resistance-channels/SRchannel.py adapts Support Resistance
+Channels, © LonesomeTheBlue, under the Mozilla Public License 2.0.
+https://www.mozilla.org/MPL/2.0/
+
+5. Repository documentation and original diagrams
+
+Unless stated otherwise, original repository documentation and diagrams are
+distributed under CC BY-NC-SA 4.0.
+
+See NOTICE.md for source links, modifications, trademarks and collection-
+specific attribution. No license or attribution implies endorsement by the
+original authors, TradingView, moomoo or Futu.
